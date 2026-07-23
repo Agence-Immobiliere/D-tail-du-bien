@@ -13,7 +13,7 @@ const biens = [
         etage: "RDC + 1",
         annee: "2020",
         localisation: "Avenue Habib Bourguiba, Carthage, Tunis - Quartier résidentiel nord, à 5 minutes des écoles internationales.",
-        images: ["PROPRIETES/villa/image 1.jpg", "PROPRIETES/villa/image 2.jpg", "PROPRIETES/villa/image 3.jpg"],
+        images: ["NOVA-ESTATE-IMAGES/PROPRIETES/villa/image 1.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/villa/image 2.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/villa/image 3.jpg"],
         equipements: ["Chauffage Central", "Climatisation", "Garage", "Jardin", "Alarme", "Piscine"],
         etat: "Disponible"
     },
@@ -31,7 +31,7 @@ const biens = [
         etage: "4ème étage (avec ascenseur)",
         annee: "2022",
         localisation: "Rue de Marseille, Centre-ville, Tunis - Hypercentre, à proximité immédiate de la station de métro.",
-        images: ["PROPRIETES/appartement/image 1.jpg", "PROPRIETES/appartement/image 2.jpg", "PROPRIETES/appartement/image 3.jpg"],
+        images: ["NOVA-ESTATE-IMAGES/PROPRIETES/appartement/image 1.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/appartement/image 2.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/appartement/image 3.jpg"],
         equipements: ["Climatisation", "Cuisine Equipée", "Ascenseur", "Sécurité", "Balcon"],
         etat: "Vendu"
     },
@@ -49,7 +49,7 @@ const biens = [
         etage: "Plain-pied",
         annee: "2015",
         localisation: "Route de la Corniche, La Marsa, Tunis - Quartier paisible et accessible.",
-        images: ["PROPRIETES/maison/image 1.jpg", "PROPRIETES/maison/image 2.jpg", "PROPRIETES/maison/image 3.jpg"],
+        images: ["NOVA-ESTATE-IMAGES/PROPRIETES/maison/image 1.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/maison/image 2.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/maison/image 3.jpg"],
         equipements: ["Jardin", "Garage", "Chauffage Central", "Terrasse"],
         etat: "Disponible"
     },
@@ -67,7 +67,7 @@ const biens = [
         etage: "3ème étage",
         annee: "2021",
         localisation: "Les Berges du Lac 1, Tunis - Zone dynamique proche des bureaux et commerces.",
-        images: ["PROPRIETES/loft/image 1.jpg", "PROPRIETES/loft/image 2.jpg", "PROPRIETES/loft/image 3.jpg"],
+        images: ["NOVA-ESTATE-IMAGES/PROPRIETES/loft/image 1.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/loft/image 2.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/loft/image 3.jpg"],
         equipements: ["Baies Vitrées", "Cuisine Américaine", "Parking Sous-sol", "Domotique"],
         etat: "Disponible"
     },
@@ -85,7 +85,7 @@ const biens = [
         etage: "R+2",
         annee: "2019",
         localisation: "Jardins de Carthage, Tunis - Résidence sécurisée et calme.",
-        images: ["PROPRIETES/townhouse/image 1.jpg", "PROPRIETES/townhouse/image 2.jpg", "PROPRIETES/townhouse/image 3.jpg"],
+        images: ["NOVA-ESTATE-IMAGES/PROPRIETES/townhouse/image 1.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/townhouse/image 2.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/townhouse/image 3.jpg"],
         equipements: ["Jardin Privatif", "Garage Fermé", "Climatisation Centralisée", "Dressing"],
         etat: "Disponible"
     },
@@ -103,7 +103,7 @@ const biens = [
         etage: "RDC + 2",
         annee: "2023",
         localisation: "Sidi Bou Saïd, Tunis - Emplacement prestigieux avec accès direct à la mer.",
-        images: ["PROPRIETES/villa-cotiere/image 1.jpg", "PROPRIETES/villa-cotiere/image 2.jpg", "PROPRIETES/villa-cotiere/image 3.jpg"],
+        images: ["NOVA-ESTATE-IMAGES/PROPRIETES/villa-cotiere/image 1.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/villa-cotiere/image 2.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/villa-cotiere/image 3.jpg"],
         equipements: ["Piscine Débordement", "Vue Mer", "Accès Plage", "Ascenseur Privé", "Jacuzzi"],
         etat: "Disponible"
     },
@@ -121,7 +121,7 @@ const biens = [
         etage: "RDC + 2",
         annee: "2017",
         localisation: "La Soukra, Tunis - Proche de l'aéroport et des grands axes routiers.",
-        images: ["PROPRIETES/villa-investissement/image 1.jpg", "PROPRIETES/villa-investissement/image 2.jpg", "PROPRIETES/villa-investissement/image 3.jpg"],
+        images: ["NOVA-ESTATE-IMAGES/PROPRIETES/villa-investissement/image 1.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/villa-investissement/image 2.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/villa-investissement/image 3.jpg"],
         equipements: ["Plusieurs Accès", "Grand Parking", "Jardin", "Systeme de Surveillance"],
         etat: "Disponible"
     },
@@ -139,7 +139,7 @@ const biens = [
         etage: "2ème étage",
         annee: "2018",
         localisation: "Avenue Mohamed V, Tunis - En plein cœur du quartier d'affaires.",
-        images: ["PROPRIETES/bureau/image 1.jpg", "PROPRIETES/bureau/image 2.jpg", "PROPRIETES/bureau/image 3.jpg"],
+        images: ["NOVA-ESTATE-IMAGES/PROPRIETES/bureau/image 1.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/bureau/image 2.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/bureau/image 3.jpg"],
         equipements: ["Fibre Optique", "Accueil", "Climatisation VRV", "Sécurité 24/7"],
         etat: "Disponible"
     },
@@ -157,7 +157,7 @@ const biens = [
         etage: "1er étage",
         annee: "2022",
         localisation: "Les Berges du Lac 2, Tunis - Environnement d'innovation et de networking.",
-        images: ["PROPRIETES/coworking/image 1.jpg", "PROPRIETES/coworking/image 2.jpg", "PROPRIETES/coworking/image 3.jpg"],
+        images: ["NOVA-ESTATE-IMAGES/PROPRIETES/coworking/image 1.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/coworking/image 2.jpg", "NOVA-ESTATE-IMAGES/PROPRIETES/coworking/image 3.jpg"],
         equipements: ["Haut Débit", "Espace Détente", "Cuisine Équipée", "Accès Badge 24/7"],
         etat: "Disponible"
     }
@@ -194,6 +194,12 @@ function chargerDetailsBien() {
     
     document.getElementById("prop-localisation").textContent = bienActuel.localisation;
     
+    const mapIframe = document.getElementById("map-iframe");
+    if (mapIframe) {
+        const encodedLoc = encodeURIComponent(bienActuel.localisation);
+        mapIframe.src = `https://maps.google.com/maps?q=${encodedLoc}&t=&z=14&ie=UTF8&iwloc=&output=embed`;
+    }
+    
     document.getElementById("main-img").src = bienActuel.images[0];
     document.getElementById("thumb1").src = bienActuel.images[0];
     document.getElementById("thumb2").src = bienActuel.images[1];
@@ -222,18 +228,28 @@ function chargerBiensSimilaires() {
     const container = document.getElementById("similaires-container");
     container.innerHTML = "";
     
-    const autresBiens = biens.filter(b => b.id !== bienActuel.id).slice(0, 3);
+    // Filtrer pour exclure le bien actuel (celui affiché dans la page principale)
+    const autresBiens = biens.filter(b => b.id !== bienActuel.id);
     
-    for (let i = 0; i < autresBiens.length; i++) {
-        const b = autresBiens[i];
+    // Mélanger aléatoirement la liste des autres biens (Fisher-Yates shuffle)
+    const biensMelanges = [...autresBiens].sort(() => Math.random() - 0.5);
+    
+    // Sélectionner 3 biens aléatoires
+    const biensRecommandes = biensMelanges.slice(0, 3);
+    
+    for (let i = 0; i < biensRecommandes.length; i++) {
+        const b = biensRecommandes[i];
         const carte = document.createElement("div");
         carte.className = "carte-bien";
         carte.innerHTML = `
             <img src="${b.images[0]}" alt="${b.title}">
             <div class="carte-infos">
-                <span class="badge-transaction" style="width: fit-content; margin-bottom: 10px;">${b.typeTransaction}</span>
+                <span class="badge-transaction" style="width: fit-content; margin-bottom: 8px;">${b.typeTransaction}</span>
                 <h4>${b.title}</h4>
                 <p class="prix">${b.price}</p>
+                <div class="carte-specs">
+                    <span><img src="NOVA-ESTATE-IMAGES/ÉLÉMENTS-STATIQUES/icons/icon-area.svg" class="icon-card" alt=""> ${b.surface}</span>
+                </div>
                 <a href="bienIM.html?id=${b.id}" class="btn-voir">Voir détails</a>
             </div>
         `;
